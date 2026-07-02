@@ -29,11 +29,7 @@ export default function App() {
     }
   };
 
-  useEffect(() => {
-    fetchData();
-  }, []);
-
-  useEffect(() => {
+   useEffect(() => {
     let timeout;
     if (search) {
       timeout = setTimeout(() => {
